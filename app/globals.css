@@ -9049,3 +9049,141 @@ main.page-speakers .invited-speakers-section .section-title {
     height: 125px !important;
   }
 }
+
+
+/* Speaker portraits: taller, narrower image windows and a more compact gallery. */
+.page-speakers .speakers-grid {
+  max-width: 760px !important;
+  gap: 16px !important;
+}
+.page-speakers .speaker-photo-wrap {
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.page-speakers .speaker-photo-wrap img {
+  width: 84% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  .page-speakers .speakers-grid {
+    max-width: 680px !important;
+    gap: 13px !important;
+  }
+  .page-speakers .speaker-photo-wrap {
+    height: 225px !important;
+  }
+  .page-speakers .speaker-photo-wrap img {
+    width: 84% !important;
+  }
+}
+@media (max-width: 720px) {
+  .page-speakers .speakers-grid {
+    max-width: 560px !important;
+  }
+  .page-speakers .speaker-photo-wrap {
+    height: 180px !important;
+    padding: 7px 6px 0 !important;
+  }
+  .page-speakers .speaker-photo-wrap img {
+    width: 88% !important;
+  }
+}
+@media (max-width: 390px) {
+  .page-speakers .speaker-photo-wrap {
+    height: 165px !important;
+  }
+}
+
+/* Laptop navigation: keep labels readable. Allow a second compact row when
+   the available width is insufficient instead of shrinking text excessively. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  .nav {
+    min-height: 78px !important;
+    height: auto !important;
+    align-items: center !important;
+    gap: 8px !important;
+    padding: 9px 12px !important;
+    flex-wrap: wrap !important;
+  }
+  .brand {
+    flex: 0 0 auto !important;
+    font-size: .82rem !important;
+    gap: 6px !important;
+  }
+  .brand img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .desktop-nav {
+    flex: 1 1 650px !important;
+    width: auto !important;
+    margin-left: auto !important;
+    justify-content: flex-end !important;
+    flex-wrap: wrap !important;
+    white-space: normal !important;
+    column-gap: 9px !important;
+    row-gap: 6px !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: .72rem !important;
+    letter-spacing: 0 !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+  }
+}
+@media (min-width: 1201px) {
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: clamp(.78rem, .76vw, .9rem) !important;
+  }
+}
+
+
+/* Final laptop navigation correction: every tab stays on one single row.
+   Use compact but readable type and distribute the available width instead
+   of wrapping the menu or shrinking labels to an unreadable size. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  .nav {
+    min-height: 68px !important;
+    height: auto !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 7px !important;
+    padding: 7px 9px !important;
+  }
+  .brand {
+    flex: 0 0 auto !important;
+    font-size: .76rem !important;
+    gap: 5px !important;
+    white-space: nowrap !important;
+  }
+  .brand img {
+    width: 34px !important;
+    height: 34px !important;
+  }
+  .desktop-nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    margin-left: auto !important;
+    flex-wrap: nowrap !important;
+    white-space: nowrap !important;
+    justify-content: space-between !important;
+    gap: clamp(3px, .35vw, 6px) !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    flex: 0 1 auto !important;
+    font-size: clamp(.64rem, .72vw, .72rem) !important;
+    letter-spacing: -.015em !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+  }
+}
