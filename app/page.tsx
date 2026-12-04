@@ -508,6 +508,7 @@ export default function Home() {
 
 
       {isSpeakersPage && (
+        <>
         <section className="soft speakers-section">
           <div className="container">
             <SectionTitle title="Keynote Speakers" />
@@ -562,11 +563,70 @@ export default function Home() {
                   <span>Indian Institute of Technology Roorkee</span>
                 </div>
               </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-sudhanshu-sharma.jpeg" alt="Prof. Sudhanshu Sharma" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Sudhanshu Sharma</h3>
+                  <p>Professor, Department of Chemistry</p>
+                  <span>Indian Institute of Technology Gandhinagar</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-abhinay-sangwai.jpeg" alt="Mr. Abhinay Sangwai" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Mr. Abhinay Sangwai</h3>
+                  <p>Head of Project Department</p>
+                  <span>Kent, India Operations</span>
+                </div>
+              </article>
             </div>
           </div>
         </section>
-      )}
 
+      <section className="soft speakers-section invited-speakers-section">
+        <div className="container">
+          <SectionTitle title="Invited Speakers" />
+          <div className="speakers-grid">
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-subrata-majumdar.png" alt="Prof. Subrata Majumdar" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Subrata Majumdar</h3>
+                <p>Department of Chemical Engineering</p>
+                <span>Indian Institute of Technology Guwahati</span>
+              </div>
+            </article>
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-pankaj-tiwari.jpeg" alt="Prof. Pankaj Tiwari" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Pankaj Tiwari</h3>
+                <p>Department of Chemical Engineering</p>
+                <span>Indian Institute of Technology Guwahati</span>
+              </div>
+            </article>
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-sandeep-kulkarni.jpeg" alt="Prof. Sandeep Kulkarni" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Sandeep Kulkarni</h3>
+                <p>Deysarkar Centre of Petroleum and Energy Transition</p>
+                <span>Indian Institute of Technology Kharagpur</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+        </>
+      )}
       {isNearbyStaysPage && (
         <section className="soft nearby-stays-section">
           <div className="container">
