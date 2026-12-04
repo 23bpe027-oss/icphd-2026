@@ -9262,3 +9262,191 @@ main.page-speakers .invited-speakers-section .section-title {
     white-space: nowrap !important;
   }
 }
+
+
+/* Fine-tune portrait width and evenly align the complete desktop-site
+   navigation row across the available bar width. */
+.page-speakers .speaker-photo-wrap img {
+  width: 96% !important;
+}
+@media (min-width: 721px) and (max-width: 1200px) {
+  .nav {
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+  }
+  .desktop-nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0 !important;
+    margin-left: 8px !important;
+    margin-right: 2px !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: clamp(5px, .55vw, 8px) !important;
+    white-space: nowrap !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    flex: 0 1 auto !important;
+    font-size: clamp(.74rem, .82vw, .84rem) !important;
+    letter-spacing: -.015em !important;
+    line-height: 1.12 !important;
+    white-space: nowrap !important;
+  }
+}
+
+
+/* Final refinement: slightly wider speaker portraits and better-balanced
+   single-row navigation across desktop and desktop-site mobile/tablet. */
+.page-speakers .speaker-photo-wrap img {
+  width: 95% !important;
+}
+
+/* Desktop-site mobile/tablet: center the complete tab group in its available
+   space, with even modest gaps rather than left-clustering or stretching. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  .desktop-nav {
+    justify-content: center !important;
+    align-items: center !important;
+    gap: clamp(6px, .65vw, 9px) !important;
+    margin-left: 6px !important;
+    margin-right: 4px !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    flex-wrap: nowrap !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: clamp(.72rem, .80vw, .80rem) !important;
+    letter-spacing: -.02em !important;
+    white-space: nowrap !important;
+    flex: 0 0 auto !important;
+  }
+}
+
+/* Full desktop: make navigation labels a little larger and add modest,
+   consistent separation without changing the navbar's width. */
+@media (min-width: 1201px) {
+  .desktop-nav {
+    justify-content: flex-end !important;
+    gap: clamp(9px, .72vw, 13px) !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: clamp(.90rem, .94vw, 1.04rem) !important;
+    white-space: nowrap !important;
+  }
+}
+
+
+/* Regular mobile menu alignment: brand stays on the left, menu control and
+   the opened navigation list align to the right. */
+@media (max-width: 720px) {
+  .nav {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+  }
+  .nav .brand {
+    margin-right: auto !important;
+    order: 0 !important;
+  }
+  .nav .menu-toggle {
+    margin-left: auto !important;
+    order: 1 !important;
+  }
+  .mobile-menu nav {
+    justify-items: stretch !important;
+    text-align: right !important;
+  }
+  .mobile-menu a,
+  .mobile-menu .mobile-nav-dropdown > summary {
+    display: block !important;
+    width: 100% !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
+  }
+  .mobile-menu .mobile-nav-dropdown > div {
+    text-align: right !important;
+  }
+}
+
+
+/* FINAL HEADER ALIGNMENT FIX — desktop and mobile
+   Keep conference identity on the left and the complete navigation on the right. */
+@media (max-width: 720px) {
+  .nav {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+    padding: 7px 10px !important;
+  }
+
+  .nav .brand {
+    display: flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+    min-width: max-content !important;
+    margin: 0 !important;
+    order: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .nav .brand img {
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 34px !important;
+  }
+
+  .nav .brand span {
+    font-size: .78rem !important;
+    white-space: nowrap !important;
+  }
+
+  .nav .desktop-nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    margin: 0 0 0 auto !important;
+    padding: 4px 0 6px 8px !important;
+    justify-content: flex-end !important;
+    align-items: center !important;
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    white-space: nowrap !important;
+    scrollbar-width: none !important;
+    -ms-overflow-style: none !important;
+    text-align: right !important;
+  }
+
+  .nav .desktop-nav::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .nav .desktop-nav a,
+  .nav .desktop-nav .nav-dropdown > summary {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    font-size: .72rem !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    padding: 5px 0 !important;
+  }
+
+  .nav .menu-toggle,
+  .mobile-menu {
+    display: none !important;
+  }
+}
