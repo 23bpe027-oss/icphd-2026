@@ -9187,3 +9187,78 @@ main.page-speakers .invited-speakers-section .section-title {
     white-space: nowrap !important;
   }
 }
+
+
+/* Final visual balance: slightly wider speaker portraits and a larger,
+   readable single-row desktop navigation without increasing navbar width. */
+.page-speakers .speaker-photo-wrap img {
+  width: 91% !important;
+}
+@media (min-width: 721px) and (max-width: 1200px) {
+  .nav {
+    flex-wrap: nowrap !important;
+    gap: 7px !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+  .brand {
+    font-size: .88rem !important;
+    gap: 6px !important;
+    flex: 0 0 auto !important;
+  }
+  .brand img {
+    width: 42px !important;
+    height: 42px !important;
+  }
+  .desktop-nav {
+    flex-wrap: nowrap !important;
+    min-width: 0 !important;
+    width: auto !important;
+    flex: 1 1 auto !important;
+    justify-content: space-between !important;
+    gap: 4px !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: clamp(.74rem, .82vw, .82rem) !important;
+    letter-spacing: -.02em !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+  }
+}
+@media (min-width: 1201px) {
+  .brand {
+    font-size: 1rem !important;
+  }
+  .brand img {
+    width: 50px !important;
+    height: 50px !important;
+  }
+  .desktop-nav {
+    gap: clamp(7px, .65vw, 11px) !important;
+    flex-wrap: nowrap !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    font-size: clamp(.86rem, .9vw, 1rem) !important;
+    white-space: nowrap !important;
+  }
+}
+
+
+/* Desktop-site mobile/tablet navigation: keep the same single row, but
+   cluster tab labels naturally instead of spreading them across the bar. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  .desktop-nav {
+    justify-content: flex-start !important;
+    gap: 5px !important;
+    margin-left: 4px !important;
+  }
+  .desktop-nav a,
+  .desktop-nav .nav-dropdown > summary {
+    flex: 0 0 auto !important;
+    font-size: clamp(.70rem, .78vw, .78rem) !important;
+    letter-spacing: -.025em !important;
+    white-space: nowrap !important;
+  }
+}
