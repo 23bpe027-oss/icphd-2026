@@ -9894,3 +9894,211 @@ body {
     left: -12px !important;
   }
 }
+
+
+/* Sponsor logo cards use the same compact dimensions as the existing
+   Media Partner / Prize Sponsor logo cards. */
+.sponsors-grid {
+  grid-template-columns: repeat(3, 174px) !important;
+  justify-content: center !important;
+  gap: 20px !important;
+}
+.sponsor-card {
+  width: 174px !important;
+  min-width: 174px !important;
+  max-width: 174px !important;
+  height: 76px !important;
+  min-height: 76px !important;
+  max-height: 76px !important;
+  padding: 4px 8px !important;
+  border-radius: 5px !important;
+}
+.sponsor-logo-box {
+  width: 100% !important;
+  height: 68px !important;
+  min-height: 68px !important;
+  max-height: 68px !important;
+}
+.sponsor-logo-box img {
+  width: 100% !important;
+  height: 68px !important;
+  object-fit: contain !important;
+}
+.sponsor-card:nth-child(2) .sponsor-logo-box img {
+  max-width: 100% !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+    max-width: 205px !important;
+  }
+  .sponsor-card {
+    width: 164px !important;
+    min-width: 164px !important;
+    max-width: 164px !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    max-height: 72px !important;
+    padding: 4px 8px !important;
+  }
+  .sponsor-logo-box {
+    height: 64px !important;
+    min-height: 64px !important;
+    max-height: 64px !important;
+  }
+  .sponsor-logo-box img {
+    height: 64px !important;
+  }
+}
+
+
+/* FINAL SPONSOR MATCH:
+   Desktop + mobile-desktop cards match the 260 x 150 student-chapter boxes.
+   The heading uses the same typography as MEDIA PARTNER / PRIZE SPONSOR.
+   Regular mobile uses the same compact footprint as its media logo cards. */
+.sponsors-heading {
+  font-size: .88rem !important;
+  font-weight: 850 !important;
+  letter-spacing: .18em !important;
+  line-height: 1.2 !important;
+  margin: 0 0 18px !important;
+}
+.sponsors-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 260px)) !important;
+  width: 100% !important;
+  max-width: 800px !important;
+  justify-content: center !important;
+  justify-items: stretch !important;
+  gap: 11px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.sponsor-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 260px !important;
+  height: 150px !important;
+  min-height: 150px !important;
+  max-height: 150px !important;
+  padding: 12px 14px !important;
+  border-radius: 12px !important;
+  box-sizing: border-box !important;
+}
+.sponsor-logo-box {
+  width: 100% !important;
+  height: 124px !important;
+  min-height: 124px !important;
+  max-height: 124px !important;
+}
+.sponsor-logo-box img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+.sponsor-tier-badge {
+  width: 82px !important;
+  height: 82px !important;
+  top: -14px !important;
+  left: -14px !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    grid-template-columns: 1fr !important;
+    width: calc(100% - 28px) !important;
+    max-width: 174px !important;
+    gap: 12px !important;
+  }
+  .sponsor-card {
+    width: 100% !important;
+    max-width: 174px !important;
+    height: 116px !important;
+    min-height: 116px !important;
+    max-height: 116px !important;
+    padding: 8px 10px !important;
+  }
+  .sponsor-logo-box {
+    height: 96px !important;
+    min-height: 96px !important;
+    max-height: 96px !important;
+  }
+  .sponsor-tier-badge {
+    width: 68px !important;
+    height: 68px !important;
+    top: -10px !important;
+    left: -10px !important;
+  }
+}
+
+
+/* Match the horizontal spacing between sponsor cards to the spacing
+   between the Media Partner and Prize Sponsor logo boxes. */
+.sponsors-grid {
+  column-gap: 20px !important;
+  row-gap: 20px !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    column-gap: 20px !important;
+    row-gap: 20px !important;
+  }
+}
+
+
+/* Sponsor boxes: slightly larger than the chapter and partner logo boxes,
+   while preserving the three-column alignment and matching visual style. */
+.sponsors-grid {
+  grid-template-columns: repeat(3, minmax(0, 274px)) !important;
+  max-width: 842px !important;
+  column-gap: 20px !important;
+  row-gap: 20px !important;
+}
+.sponsor-card {
+  width: 100% !important;
+  max-width: 274px !important;
+  height: 162px !important;
+  min-height: 162px !important;
+  max-height: 162px !important;
+  padding: 13px 15px !important;
+}
+.sponsor-logo-box {
+  height: 136px !important;
+  min-height: 136px !important;
+  max-height: 136px !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 184px !important;
+    width: calc(100% - 28px) !important;
+  }
+  .sponsor-card {
+    max-width: 184px !important;
+    height: 124px !important;
+    min-height: 124px !important;
+    max-height: 124px !important;
+    padding: 9px 11px !important;
+  }
+  .sponsor-logo-box {
+    height: 104px !important;
+    min-height: 104px !important;
+    max-height: 104px !important;
+  }
+}
+
+
+/* Exact gap parity with the Media Partner / Prize Sponsor logo boxes:
+   desktop and mobile-desktop use 40px; regular mobile uses 10px. */
+@media (min-width: 721px) {
+  .sponsors-grid {
+    column-gap: 40px !important;
+    row-gap: 20px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    column-gap: 10px !important;
+    row-gap: 10px !important;
+  }
+}
