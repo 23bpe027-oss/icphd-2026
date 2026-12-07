@@ -10249,3 +10249,72 @@ body {
     width: 184px !important;
   }
 }
+
+
+/* MOBILE-DESKTOP ONLY: widen sponsor cards without affecting other layouts. */
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid {
+    width: min(92%, 980px) !important;
+    max-width: 980px !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    column-gap: 32px !important;
+  }
+  .sponsor-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+}
+
+
+/* REGULAR MOBILE ONLY: compact sponsor layout to prevent cards and badges
+   overlapping. Keep two cards on row one and centre the third below. */
+@media (max-width: 720px) {
+  .sponsors-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: min(100% - 36px, 390px) !important;
+    max-width: 390px !important;
+    column-gap: 12px !important;
+    row-gap: 20px !important;
+    justify-content: center !important;
+    justify-items: stretch !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .sponsor-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 126px !important;
+    min-height: 126px !important;
+    max-height: 126px !important;
+    padding: 8px !important;
+    box-sizing: border-box !important;
+  }
+  .sponsor-card:nth-child(3) {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    width: min(100%, 184px) !important;
+    max-width: 184px !important;
+  }
+  .sponsor-logo-box {
+    width: 100% !important;
+    height: 108px !important;
+    min-height: 108px !important;
+    max-height: 108px !important;
+  }
+  .sponsor-logo-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  .sponsor-tier-badge {
+    width: 48px !important;
+    height: 48px !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: auto !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
