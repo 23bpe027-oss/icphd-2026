@@ -395,6 +395,22 @@ export default function Home() {
       </section>
 
       <section className="dark-strip reveal reveal-delay-1">
+        <div className="sponsors-section">
+          <p className="sponsors-heading">SPONSORS</p>
+          <div className="sponsors-grid">
+            <div className="sponsor-card">
+              <img className="sponsor-tier-badge" src="/assets/silver-sponsor-badge.png" alt="Silver Sponsor" />
+              <div className="sponsor-logo-box"><img src="/assets/sponsor-ongc.jpg" alt="ONGC" /></div>
+            </div>
+            <div className="sponsor-card">
+              <img className="sponsor-tier-badge" src="/assets/bronze-sponsor-badge.png" alt="Bronze Sponsor" />
+              <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
+            </div>
+            <div className="sponsor-card">
+              <div className="sponsor-logo-box"><img src="/assets/sponsor-semiconfab.jpg" alt="SEMICONFAB Technologies" /></div>
+            </div>
+          </div>
+        </div>
         <div className="media-partner-panel">
           <div className="media-partner-item">
             <p className="media-partner-item-label">MEDIA PARTNER</p>
