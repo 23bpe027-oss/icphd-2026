@@ -9473,23 +9473,24 @@ body {
 }
 
 
-/* Keynote speaker layout: five centered cards in the first row and
-   four centered cards in the second row on wide desktop screens. */
+/* Layout-only keynote adjustment.
+   Preserve the existing speaker-card, portrait, typography and spacing rules. */
 @media (min-width: 1000px) {
   .page-speakers .speakers-grid {
     display: grid !important;
     grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
-    justify-items: stretch !important;
-    align-items: stretch !important;
+    max-width: 1180px !important;
+    width: 100% !important;
     column-gap: 18px !important;
     row-gap: 22px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
   }
   .page-speakers .speakers-grid > .speaker-card {
     grid-column: span 2 !important;
     width: 100% !important;
     max-width: none !important;
     justify-self: stretch !important;
-    text-align: center !important;
   }
   .page-speakers .speakers-grid > .speaker-card:nth-child(6) {
     grid-column: 2 / span 2 !important;
@@ -9507,8 +9508,56 @@ body {
     grid-column: 8 / span 2 !important;
     grid-row: 2 !important;
   }
-  .page-speakers .speaker-info {
-    text-align: center !important;
-    align-items: center !important;
+}
+
+
+/* Restore reliable vertical touch scrolling across the full website.
+   Keep horizontal clipping, but never lock the document's vertical axis. */
+html,
+body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+  touch-action: pan-y pinch-zoom !important;
+  overscroll-behavior-y: auto !important;
+}
+body {
+  position: static !important;
+}
+@media (max-width: 720px) {
+  .mobile-menu {
+    touch-action: pan-y !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+}
+
+
+/* Latest header refinement:
+   remove excess gap below the fixed navigation on desktop-site mobile/tablet,
+   and left-align every label inside the hamburger dropdown. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  .hero {
+    margin-top: 68px !important;
+  }
+  .hero-inner {
+    padding-top: 0 !important;
+  }
+  .hero .top-logos {
+    margin-top: 0 !important;
+  }
+}
+@media (max-width: 720px) {
+  .mobile-menu nav {
+    justify-items: stretch !important;
+    text-align: left !important;
+  }
+  .mobile-menu a,
+  .mobile-menu .mobile-nav-dropdown > summary {
+    text-align: left !important;
+  }
+  .mobile-menu .mobile-nav-dropdown > div,
+  .mobile-menu .mobile-nav-dropdown > div a {
+    text-align: left !important;
   }
 }

@@ -287,11 +287,8 @@ export default function Home() {
     };
   }, []);
 
-  useEffect(() => {
-    document.body.style.overflow = menuOpen ? 'hidden' : '';
-    return () => { document.body.style.overflow = ''; };
-  }, [menuOpen]);
-
+  // Keep the document touch-scrollable; the mobile menu has its own
+  // scrollable overlay and does not need to lock the page body.
   const closeMenu = () => setMenuOpen(false);
 
   return (
