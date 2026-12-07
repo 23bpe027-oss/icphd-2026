@@ -9561,3 +9561,95 @@ body {
     text-align: left !important;
   }
 }
+
+
+/* Hard override for the gap below the fixed header on phone and
+   desktop-site-on-phone/tablet widths. Bring the PDEU logo row directly
+   below the navigation; remove accumulated hero top/bottom spacing. */
+@media (max-width: 1200px) {
+  .hero {
+    margin-top: 68px !important;
+    padding-top: 0 !important;
+  }
+  .hero-inner {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+  }
+  .hero .top-logos {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding-top: 0 !important;
+  }
+}
+
+
+/* Speaker layout update for desktop and mobile-desktop/tablet only.
+   Regular mobile (720px and below) deliberately retains its existing layout. */
+@media (min-width: 721px) {
+  /* Keynotes: five on the first row, four centered on the second row. */
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 1180px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    column-gap: clamp(5px, 1.5vw, 18px) !important;
+    row-gap: 22px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    justify-self: stretch !important;
+  }
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(6) {
+    grid-column: 2 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(7) {
+    grid-column: 4 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(8) {
+    grid-column: 6 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(9) {
+    grid-column: 8 / span 2 !important;
+    grid-row: 2 !important;
+  }
+
+  /* Invited speakers: three cards in a centered row on desktop and tablet. */
+  main.page-speakers > .invited-speakers-section .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 1180px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    column-gap: clamp(5px, 1.5vw, 18px) !important;
+    row-gap: 22px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    justify-self: stretch !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(1) {
+    grid-column: 3 / span 2 !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(2) {
+    grid-column: 5 / span 2 !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(3) {
+    grid-column: 7 / span 2 !important;
+  }
+}

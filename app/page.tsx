@@ -532,7 +532,7 @@ export default function Home() {
               </article>
               <article className="speaker-card">
                 <div className="speaker-photo-wrap">
-                  <img src="https://ceat.okstate.edu/che/site-files/images/bikkina.jpg" alt="Prof. Prem Bikkina" />
+                  <img src="/assets/speaker-prem-bikkina.jpg" alt="Prof. Prem Bikkina" />
                 </div>
                 <div className="speaker-info">
                   <h3>Prof. Prem Bikkina</h3>
