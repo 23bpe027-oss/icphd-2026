@@ -404,7 +404,7 @@ export default function Home() {
             </div>
             <div className="sponsor-card">
               <img className="sponsor-tier-badge" src="/assets/bronze-sponsor-badge.png" alt="Bronze Sponsor" />
-              <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
+              <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl-cropped.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
             </div>
             <div className="sponsor-card">
               <div className="sponsor-logo-box"><img src="/assets/sponsor-semiconfab.jpg" alt="SEMICONFAB Technologies" /></div>
