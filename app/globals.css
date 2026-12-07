@@ -10171,3 +10171,81 @@ body {
     max-height: 112px !important;
   }
 }
+
+/* MOBILE-DESKTOP ONLY (721px–1050px):
+   Match sponsor cards to the Media Partner / Prize Sponsor cards.
+   Regular mobile and full desktop remain unchanged. */
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-heading {
+    font-size: .88rem !important;
+    font-weight: 850 !important;
+    letter-spacing: .18em !important;
+    line-height: 1.2 !important;
+    margin: 0 0 18px !important;
+  }
+  .sponsors-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: min(75%, 885px) !important;
+    max-width: 885px !important;
+    column-gap: 40px !important;
+    row-gap: 20px !important;
+    justify-content: center !important;
+    justify-items: stretch !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .sponsor-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 150px !important;
+    min-height: 150px !important;
+    max-height: 150px !important;
+    padding: 12px !important;
+    border-radius: 10px !important;
+    box-sizing: border-box !important;
+  }
+  .sponsor-logo-box {
+    width: 100% !important;
+    height: 126px !important;
+    min-height: 126px !important;
+    max-height: 126px !important;
+  }
+  .sponsor-logo-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  .sponsor-tier-badge {
+    width: 68px !important;
+    height: 68px !important;
+  }
+}
+
+/* REGULAR MOBILE ONLY: two sponsor cards on the first row,
+   with the third card centred directly underneath. */
+@media (max-width: 720px) {
+  .sponsors-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 184px)) !important;
+    width: 100% !important;
+    max-width: 378px !important;
+    justify-content: center !important;
+    justify-items: center !important;
+    column-gap: 10px !important;
+    row-gap: 18px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+  .sponsor-card {
+    width: 100% !important;
+    max-width: 184px !important;
+    min-width: 0 !important;
+  }
+  .sponsor-card:nth-child(3) {
+    grid-column: 1 / -1 !important;
+    justify-self: center !important;
+    width: 184px !important;
+  }
+}
