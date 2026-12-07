@@ -584,6 +584,28 @@ export default function Home() {
                   <span>Kent, India Operations</span>
                 </div>
               </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-jennifer-miskimins.jpeg" alt="Prof. Jennifer Miskimins" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Jennifer Miskimins</h3>
+                  <p>2026 SPE President; Professor, Petroleum Engineering Department</p>
+                  <span>Colorado School of Mines (Mines), USA</span>
+                </div>
+              </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-anand-gupta.png" alt="Dr. Anand Gupta" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Dr. Anand Gupta</h3>
+                  <p>Former Executive Director, ONGC</p>
+                  <span>Former ADG (Dev.), DGH</span>
+                </div>
+              </article>
             </div>
           </div>
         </section>

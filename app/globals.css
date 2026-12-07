@@ -9375,78 +9375,140 @@ main.page-speakers .invited-speakers-section .section-title {
 }
 
 
-/* FINAL HEADER ALIGNMENT FIX — desktop and mobile
-   Keep conference identity on the left and the complete navigation on the right. */
-@media (max-width: 720px) {
+/* Latest requested correction: remove the white overscroll strip and
+   right-align the full navigation row on desktop-site tablet/mobile widths. */
+html {
+  background: #061d39 !important;
+  overscroll-behavior-y: none;
+}
+body {
+  overscroll-behavior-y: none;
+}
+.nav {
+  top: 0 !important;
+  margin-top: 0 !important;
+}
+@media (min-width: 721px) and (max-width: 1200px) {
   .nav {
-    display: flex !important;
     flex-wrap: nowrap !important;
-    align-items: center !important;
     justify-content: space-between !important;
-    gap: 8px !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
-    overflow: hidden !important;
-    padding: 7px 10px !important;
   }
-
   .nav .brand {
-    display: flex !important;
-    align-items: center !important;
     flex: 0 0 auto !important;
-    min-width: max-content !important;
-    margin: 0 !important;
-    order: 0 !important;
-    white-space: nowrap !important;
+    margin-right: auto !important;
   }
-
-  .nav .brand img {
-    width: 34px !important;
-    height: 34px !important;
-    flex: 0 0 34px !important;
-  }
-
-  .nav .brand span {
-    font-size: .78rem !important;
-    white-space: nowrap !important;
-  }
-
-  .nav .desktop-nav {
+  .desktop-nav {
     display: flex !important;
-    flex: 1 1 auto !important;
-    min-width: 0 !important;
+    flex: 0 1 auto !important;
     width: auto !important;
-    margin: 0 0 0 auto !important;
-    padding: 4px 0 6px 8px !important;
+    min-width: 0 !important;
+    margin-left: auto !important;
+    margin-right: 0 !important;
     justify-content: flex-end !important;
     align-items: center !important;
     flex-wrap: nowrap !important;
-    gap: 12px !important;
-    overflow-x: auto !important;
-    overflow-y: hidden !important;
+    gap: clamp(4px, .5vw, 8px) !important;
     white-space: nowrap !important;
-    scrollbar-width: none !important;
-    -ms-overflow-style: none !important;
+  }
+}
+
+
+/* Restore the original compact phone navigation: hamburger button plus
+   slide-down mobile menu. Desktop/tablet navigation remains unchanged. */
+@media (max-width: 720px) {
+  .nav {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+  .nav .brand {
+    order: 0 !important;
+    margin-right: auto !important;
+    flex: 0 0 auto !important;
+  }
+  .nav .desktop-nav {
+    display: none !important;
+  }
+  .nav .menu-toggle {
+    display: block !important;
+    order: 1 !important;
+    margin-left: auto !important;
+    flex: 0 0 auto !important;
+  }
+  .mobile-menu {
+    position: fixed !important;
+    inset: 68px 0 0 !important;
+    z-index: 999 !important;
+    display: block !important;
+    overflow-y: auto !important;
+    background: rgba(4, 25, 48, .99) !important;
+    padding: 18px 15px 30px !important;
+    transform: translateY(-110%) !important;
+    transition: transform .3s ease !important;
+  }
+  .mobile-menu.is-open {
+    transform: translateY(0) !important;
+  }
+  .mobile-menu nav {
+    display: grid !important;
+    gap: 8px !important;
+    justify-items: stretch !important;
     text-align: right !important;
   }
-
-  .nav .desktop-nav::-webkit-scrollbar {
-    display: none !important;
+  .mobile-menu a,
+  .mobile-menu .mobile-nav-dropdown > summary {
+    display: block !important;
+    width: 100% !important;
+    text-align: right !important;
+    box-sizing: border-box !important;
   }
+  .mobile-menu .mobile-nav-dropdown > div {
+    text-align: right !important;
+  }
+}
 
-  .nav .desktop-nav a,
-  .nav .desktop-nav .nav-dropdown > summary {
-    display: inline-flex !important;
-    flex: 0 0 auto !important;
+
+/* Keynote speaker layout: five centered cards in the first row and
+   four centered cards in the second row on wide desktop screens. */
+@media (min-width: 1000px) {
+  .page-speakers .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+    column-gap: 18px !important;
+    row-gap: 22px !important;
+  }
+  .page-speakers .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+    width: 100% !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+    text-align: center !important;
+  }
+  .page-speakers .speakers-grid > .speaker-card:nth-child(6) {
+    grid-column: 2 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-speakers .speakers-grid > .speaker-card:nth-child(7) {
+    grid-column: 4 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-speakers .speakers-grid > .speaker-card:nth-child(8) {
+    grid-column: 6 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-speakers .speakers-grid > .speaker-card:nth-child(9) {
+    grid-column: 8 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-speakers .speaker-info {
+    text-align: center !important;
     align-items: center !important;
-    font-size: .72rem !important;
-    line-height: 1.2 !important;
-    white-space: nowrap !important;
-    padding: 5px 0 !important;
-  }
-
-  .nav .menu-toggle,
-  .mobile-menu {
-    display: none !important;
   }
 }
