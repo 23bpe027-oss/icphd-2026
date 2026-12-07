@@ -9698,3 +9698,19 @@ body {
     margin-bottom: 0 !important;
   }
 }
+
+
+/* Mobile-desktop: the keynote section inherited a 58vh minimum height,
+   leaving a large empty band after the last keynote row. Let its content
+   determine the section height and keep a compact gap before invited speakers. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  main.page-speakers > .speakers-section:not(.invited-speakers-section) {
+    min-height: 0 !important;
+    height: auto !important;
+    padding-bottom: 22px !important;
+    margin-bottom: 0 !important;
+  }
+  main.page-speakers > .invited-speakers-section {
+    padding-top: 18px !important;
+  }
+}
