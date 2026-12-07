@@ -10318,3 +10318,14 @@ body {
     transform: translate(-50%, -50%) !important;
   }
 }
+
+
+/* REGULAR MOBILE ONLY: move the BPCL bronze badge to the top-right corner. */
+@media (max-width: 720px) {
+  .sponsor-card:nth-child(2) .sponsor-tier-badge {
+    left: auto !important;
+    right: 0 !important;
+    top: 0 !important;
+    transform: translate(50%, -50%) !important;
+  }
+}
