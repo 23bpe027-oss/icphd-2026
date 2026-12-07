@@ -9653,3 +9653,48 @@ body {
     grid-column: 7 / span 2 !important;
   }
 }
+
+
+/* MOBILE SPACING FIX — the navigation is sticky and already occupies its
+   normal document space, so do not add a second header-height offset.
+   Keep the regular mobile speaker grid/cards unchanged. */
+@media (max-width: 720px) {
+  /* Home: remove the 68px top margin that created the large white band. */
+  main.page-home > .hero {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+  main.page-home > .hero .hero-inner {
+    margin-top: 0 !important;
+  }
+
+  /* Inner pages: remove oversized top padding added for a fixed header.
+     Retain a modest, consistent breathing space before each page heading. */
+  main.page-speakers > .speakers-section,
+  main.page-themes > .conference-content,
+  main.page-previous-editions > .previous-editions-section,
+  main.page-nearby-stays > .nearby-stays-section,
+  main.page-nearby-attractions > .nearby-attractions-section,
+  main.page-advisory-committee > .advisory-committee-section,
+  main.page-organizing-committee > .organizing-committee-section,
+  main.page-registration > .registration {
+    padding-top: 24px !important;
+  }
+}
+
+
+/* Mobile-desktop view: collapse the viewport-sized minimum height on the
+   invited-speakers section so the footer follows the three cards naturally.
+   Regular mobile (720px and below) and full desktop remain untouched. */
+@media (min-width: 721px) and (max-width: 1200px) {
+  main.page-speakers > .invited-speakers-section {
+    min-height: 0 !important;
+    height: auto !important;
+    padding-top: 16px !important;
+    padding-bottom: 28px !important;
+    margin-bottom: 0 !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid {
+    margin-bottom: 0 !important;
+  }
+}
