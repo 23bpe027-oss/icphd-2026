@@ -9894,3 +9894,60 @@ body {
     left: -12px !important;
   }
 }
+
+
+/* Sponsor logo cards use the same compact dimensions as the existing
+   Media Partner / Prize Sponsor logo cards. */
+.sponsors-grid {
+  grid-template-columns: repeat(3, 174px) !important;
+  justify-content: center !important;
+  gap: 20px !important;
+}
+.sponsor-card {
+  width: 174px !important;
+  min-width: 174px !important;
+  max-width: 174px !important;
+  height: 76px !important;
+  min-height: 76px !important;
+  max-height: 76px !important;
+  padding: 4px 8px !important;
+  border-radius: 5px !important;
+}
+.sponsor-logo-box {
+  width: 100% !important;
+  height: 68px !important;
+  min-height: 68px !important;
+  max-height: 68px !important;
+}
+.sponsor-logo-box img {
+  width: 100% !important;
+  height: 68px !important;
+  object-fit: contain !important;
+}
+.sponsor-card:nth-child(2) .sponsor-logo-box img {
+  max-width: 100% !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+    max-width: 205px !important;
+  }
+  .sponsor-card {
+    width: 164px !important;
+    min-width: 164px !important;
+    max-width: 164px !important;
+    height: 72px !important;
+    min-height: 72px !important;
+    max-height: 72px !important;
+    padding: 4px 8px !important;
+  }
+  .sponsor-logo-box {
+    height: 64px !important;
+    min-height: 64px !important;
+    max-height: 64px !important;
+  }
+  .sponsor-logo-box img {
+    height: 64px !important;
+  }
+}
