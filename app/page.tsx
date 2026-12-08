@@ -231,6 +231,7 @@ export default function Home() {
   const isThemesPage = pathname === '/themes';
   const isPreviousEditionsPage = pathname === '/previous-editions';
   const isSpeakersPage = pathname === '/speakers';
+  const isHomePage = pathname === '/';
   const isCommitteePage = pathname === '/organizing-committee';
   const isAdvisoryPage = pathname === '/advisory-committee';
   const isNearbyStaysPage = pathname === '/nearby-stays';
@@ -399,11 +400,14 @@ export default function Home() {
           <p className="sponsors-heading">SPONSORS</p>
           <div className="sponsors-grid">
             <div className="sponsor-card">
-              <img className="sponsor-tier-badge" src="/assets/silver-sponsor-badge.png" alt="Silver Sponsor" />
-              <div className="sponsor-logo-box"><img src="/assets/sponsor-ongc.jpg" alt="ONGC" /></div>
+              <p className="sponsor-tier-label">SILVER SPONSOR</p>
+              <div className="sponsor-logo-box sponsor-ongc-dual-logos">
+                <img src="/assets/sponsor-ongc-wordmark.jpg" alt="ONGC Energy: Now and Next logo" />
+                <img src="/assets/sponsor-ongc-emblem.jpg" alt="ONGC Hindi emblem logo" />
+              </div>
             </div>
             <div className="sponsor-card">
-              <img className="sponsor-tier-badge" src="/assets/bronze-sponsor-badge.png" alt="Bronze Sponsor" />
+              <p className="sponsor-tier-label">BRONZE SPONSOR</p>
               <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl-cropped.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
             </div>
             <div className="sponsor-card">
@@ -459,6 +463,149 @@ export default function Home() {
             <SectionTitle title="Conference Themes" />
             <div className="theme-grid">{themes.map(theme => <article className="theme-card" key={theme.title}><h3>{theme.title}</h3><ul>{theme.items.map(item => <li key={item}>{item}</li>)}</ul></article>)}</div>
           </div>
+
+          {isHomePage && (
+        <>
+        <section className="soft speakers-section">
+          <div className="container">
+            <SectionTitle title="Keynote Speakers" />
+            <div className="speakers-grid">
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="https://www.hw.ac.uk/image-library/pure-upload/Andreas-Busch/andreas-busch-profile-151923224.x564e488e.jpg?f=webp&fit=crop&h=480&q=80&w=480" alt="Prof. Andreas Busch" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Andreas Busch</h3>
+                  <p>Professor in Earth Sciences – GeoEnergy</p>
+                  <span>Heriot-Watt University</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="https://www.iitg.ac.in/chemeng/faculty/b22e77b03d0a2085e34b8f117f5f5157479c6a27jpeg" alt="Prof. Anugrah Singh" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Anugrah Singh</h3>
+                  <p>Professor, Department of Chemical Engineering</p>
+                  <span>Indian Institute of Technology Guwahati</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-prem-bikkina.jpg" alt="Prof. Prem Bikkina" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Prem Bikkina</h3>
+                  <p>Professor; Harold Courson Chair in Petroleum Engineering; Petroleum Program Director</p>
+                  <span>Oklahoma State University</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="https://www.geos.iitb.ac.in/uploads/VV_1_56576d0278.jpg" alt="Prof. Vikram Vishal" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Vikram Vishal</h3>
+                  <p>Professor, Department of Earth Sciences</p>
+                  <span>Indian Institute of Technology Bombay</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/guest-hari-prakash-veluswamy.jpg" alt="Prof. Hari Prakash Veluswamy" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Hari Prakash Veluswamy</h3>
+                  <p>Associate Professor, Department of Chemical Engineering</p>
+                  <span>Indian Institute of Technology Roorkee</span>
+                </div>
+              </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-sudhanshu-sharma.jpeg" alt="Prof. Sudhanshu Sharma" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Sudhanshu Sharma</h3>
+                  <p>Professor, Department of Chemistry</p>
+                  <span>Indian Institute of Technology Gandhinagar</span>
+                </div>
+              </article>
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-abhinay-sangwai.jpeg" alt="Mr. Abhinay Sangwai" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Mr. Abhinay Sangwai</h3>
+                  <p>Head of Project Department</p>
+                  <span>Kent, India Operations</span>
+                </div>
+              </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-jennifer-miskimins.jpeg" alt="Prof. Jennifer Miskimins" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Prof. Jennifer Miskimins</h3>
+                  <p>2026 SPE President; Professor, Petroleum Engineering Department</p>
+                  <span>Colorado School of Mines (Mines), USA</span>
+                </div>
+              </article>
+
+              <article className="speaker-card">
+                <div className="speaker-photo-wrap">
+                  <img src="/assets/speaker-anand-gupta.png" alt="Dr. Anand Gupta" loading="lazy" />
+                </div>
+                <div className="speaker-info">
+                  <h3>Dr. Anand Gupta</h3>
+                  <p>Former Executive Director, ONGC</p>
+                  <span>Former ADG (Dev.), DGH</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+      <section className="soft speakers-section invited-speakers-section">
+        <div className="container">
+          <SectionTitle title="Invited Speakers" />
+          <div className="speakers-grid">
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-subrata-majumdar.png" alt="Prof. Subrata Majumdar" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Subrata Majumdar</h3>
+                <p>Department of Chemical Engineering</p>
+                <span>Indian Institute of Technology Guwahati</span>
+              </div>
+            </article>
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-pankaj-tiwari.jpeg" alt="Prof. Pankaj Tiwari" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Pankaj Tiwari</h3>
+                <p>Department of Chemical Engineering</p>
+                <span>Indian Institute of Technology Guwahati</span>
+              </div>
+            </article>
+            <article className="speaker-card">
+              <div className="speaker-photo-wrap">
+                <img src="/assets/speaker-sandeep-kulkarni.jpeg" alt="Prof. Sandeep Kulkarni" loading="lazy" />
+              </div>
+              <div className="speaker-info">
+                <h3>Prof. Sandeep Kulkarni</h3>
+                <p>Deysarkar Centre of Petroleum and Energy Transition</p>
+                <span>Indian Institute of Technology Kharagpur</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+        </>
+          )}
         </div>
       </section>
 
