@@ -10329,3 +10329,1220 @@ body {
     transform: translate(50%, -50%) !important;
   }
 }
+
+
+/* Sponsor tier labels replace the former floating Silver/Bronze badge images. */
+.sponsor-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 6px !important;
+  overflow: visible !important;
+}
+.sponsor-tier-label {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  font-size: .78rem !important;
+  font-weight: 850 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+.sponsor-card .sponsor-logo-box {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+}
+@media (max-width: 720px) {
+  .sponsor-card {
+    height: 126px !important;
+    min-height: 126px !important;
+    max-height: 126px !important;
+    padding: 7px !important;
+    gap: 4px !important;
+  }
+  .sponsor-tier-label {
+    font-size: .62rem !important;
+    letter-spacing: .07em !important;
+  }
+  .sponsor-card .sponsor-logo-box {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+}
+
+
+/* ONGC sponsor card: display both supplied ONGC logos side by side. */
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+}
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  display: block !important;
+  width: calc(50% - 4px) !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  max-width: calc(50% - 4px) !important;
+  object-fit: contain !important;
+}
+
+
+/* HOME SCROLL SPEAKERS: mirror the compact Speakers tab cards and layout. */
+.page-home .speakers-section .speakers-grid {
+  max-width: 760px !important;
+  gap: 16px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.page-home .speakers-section .speaker-card {
+  background: #ffffff !important;
+  border: 1.5px solid rgba(98,185,236,.85) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 5px 16px rgba(2,25,48,.12) !important;
+  overflow: hidden !important;
+}
+.page-home .speakers-section .speaker-photo-wrap {
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.page-home .speakers-section .speaker-photo-wrap img {
+  width: 84% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+}
+.page-home .speakers-section .speaker-info {
+  padding: 10px 10px 13px !important;
+  text-align: center !important;
+}
+.page-home .speakers-section .speaker-info h3 {
+  color: #12345a !important;
+  font-size: .94rem !important;
+  line-height: 1.22 !important;
+  margin-bottom: 5px !important;
+}
+.page-home .speakers-section .speaker-info p {
+  color: #315b7c !important;
+  font-size: .77rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 4px !important;
+}
+.page-home .speakers-section .speaker-info span {
+  color: #315b7c !important;
+  opacity: 1 !important;
+  font-size: .70rem !important;
+  line-height: 1.3 !important;
+}
+@media (min-width: 721px) {
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid,
+  .page-home .invited-speakers-section .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    column-gap: 16px !important;
+    row-gap: 18px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speaker-card,
+  .page-home .invited-speakers-section .speaker-card {
+    grid-column: span 2 !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speaker-card:nth-child(6) {
+    grid-column: 2 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speaker-card:nth-child(7) {
+    grid-column: 4 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speaker-card:nth-child(8) {
+    grid-column: 6 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speaker-card:nth-child(9) {
+    grid-column: 8 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .invited-speakers-section .speaker-card:nth-child(1) {
+    grid-column: 3 / span 2 !important;
+  }
+  .page-home .invited-speakers-section .speaker-card:nth-child(2) {
+    grid-column: 5 / span 2 !important;
+  }
+  .page-home .invited-speakers-section .speaker-card:nth-child(3) {
+    grid-column: 7 / span 2 !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  .page-home .speakers-section .speakers-grid {
+    max-width: 680px !important;
+    gap: 13px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 225px !important;
+  }
+}
+@media (max-width: 720px) {
+  .page-home .speakers-section .speakers-grid {
+    max-width: 560px !important;
+    gap: 9px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 180px !important;
+    padding: 7px 6px 0 !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap img {
+    width: 88% !important;
+  }
+  .page-home .speakers-section .speaker-info {
+    padding: 8px 6px 10px !important;
+  }
+  .page-home .speakers-section .speaker-info h3 {
+    font-size: .78rem !important;
+  }
+  .page-home .speakers-section .speaker-info p {
+    font-size: .64rem !important;
+  }
+  .page-home .speakers-section .speaker-info span {
+    font-size: .59rem !important;
+  }
+}
+@media (max-width: 390px) {
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 165px !important;
+  }
+}
+
+
+/* Sponsor refinement: add breathing room above sponsor cards, centre tier
+   headings, and centre all sponsor marks within their respective boxes. */
+.sponsors-grid {
+  margin-top: 28px !important;
+}
+.sponsor-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+}
+.sponsor-tier-label {
+  width: 100% !important;
+  text-align: center !important;
+  align-self: center !important;
+  margin: 0 auto !important;
+}
+.sponsor-card .sponsor-logo-box {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  text-align: center !important;
+  overflow: hidden !important;
+}
+.sponsor-card .sponsor-logo-box > img {
+  display: block !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: 0 auto !important;
+}
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos {
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: 0 !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    margin-top: 24px !important;
+  }
+  .sponsor-card {
+    gap: 5px !important;
+  }
+  .sponsor-tier-label {
+    text-align: center !important;
+    font-size: .62rem !important;
+  }
+}
+
+
+/* FINAL HOMEPAGE SPEAKER DIMENSIONS — mirror the actual Speakers tab grid.
+   Wider gallery restores the intended card width; portraits/cards use the
+   same compact heights and typography as the dedicated Speakers page. */
+.page-home .speakers-section .speakers-grid {
+  max-width: 1180px !important;
+  width: 100% !important;
+  gap: 18px !important;
+}
+.page-home .speakers-section .speaker-card {
+  height: auto !important;
+  min-height: 0 !important;
+}
+.page-home .speakers-section .speaker-photo-wrap {
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+}
+.page-home .speakers-section .speaker-info {
+  padding: 10px 10px 13px !important;
+}
+@media (min-width: 721px) and (max-width: 1200px) {
+  .page-home .speakers-section .speakers-grid {
+    max-width: 680px !important;
+    width: 100% !important;
+    gap: 13px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 225px !important;
+  }
+}
+@media (max-width: 720px) {
+  .page-home .speakers-section .speakers-grid {
+    max-width: 560px !important;
+    width: 100% !important;
+    gap: 9px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 180px !important;
+    padding: 7px 6px 0 !important;
+  }
+}
+@media (max-width: 390px) {
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 165px !important;
+  }
+}
+
+
+/* Heading clearance: add breathing room above section headings so they
+   don't collide visually with the preceding section/content. */
+.page-home .dates-section,
+.page-home .speakers-section {
+  padding-top: 38px !important;
+}
+.page-home .dates-section > .container,
+.page-home .speakers-section > .container {
+  padding-top: 8px !important;
+}
+.page-home .dates-section .section-title,
+.page-home .speakers-section .section-title {
+  margin-top: 8px !important;
+}
+@media (max-width: 720px) {
+  .page-home .dates-section,
+  .page-home .speakers-section {
+    padding-top: 30px !important;
+  }
+}
+
+
+/* SPONSOR SECTION FINAL FIX:
+   Put tier titles visibly above the individual white logo boxes, lower the
+   row slightly, and vertically centre the ONGC and BPCL artwork. */
+.sponsors-grid {
+  margin-top: 42px !important;
+  align-items: start !important;
+}
+.sponsors-grid > .sponsor-card {
+  position: relative !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 9px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+.sponsors-grid .sponsor-tier-label {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  width: 100% !important;
+  min-height: 18px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  font-size: .78rem !important;
+  font-weight: 850 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  text-shadow: 0 1px 3px rgba(0,0,0,.25) !important;
+}
+.sponsors-grid .sponsor-logo-box {
+  display: flex !important;
+  flex: 0 0 148px !important;
+  width: 100% !important;
+  height: 148px !important;
+  min-height: 148px !important;
+  max-height: 148px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background: #ffffff !important;
+  overflow: hidden !important;
+}
+.sponsors-grid .sponsor-logo-box > img {
+  display: block !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  margin: auto !important;
+}
+.sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos {
+  flex-direction: row !important;
+  gap: 8px !important;
+  padding: 8px !important;
+}
+.sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  width: calc(50% - 4px) !important;
+  height: 100% !important;
+  max-width: calc(50% - 4px) !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+.sponsors-grid > .sponsor-card:nth-child(3) .sponsor-logo-box {
+  margin-top: 27px !important;
+}
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid .sponsor-logo-box {
+    flex-basis: 126px !important;
+    height: 126px !important;
+    min-height: 126px !important;
+    max-height: 126px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    margin-top: 34px !important;
+  }
+  .sponsors-grid > .sponsor-card {
+    gap: 6px !important;
+  }
+  .sponsors-grid .sponsor-tier-label {
+    min-height: 14px !important;
+    font-size: .62rem !important;
+    letter-spacing: .07em !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    flex-basis: 104px !important;
+    height: 104px !important;
+    min-height: 104px !important;
+    max-height: 104px !important;
+  }
+  .sponsors-grid > .sponsor-card:nth-child(3) .sponsor-logo-box {
+    margin-top: 20px !important;
+  }
+}
+
+
+/* Sponsor logo boxes: use the same rounded 16px corners as student-chapter cards. */
+.sponsors-grid .sponsor-logo-box {
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+
+
+/* HOMEPAGE SPEAKERS — exact visual sizing parity with the dedicated Speakers tab.
+   Keep the homepage cards, portraits, typography and responsive grid identical. */
+.page-home .speakers-section .speaker-card {
+  border: 1px solid #dce6f0 !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 12px 32px rgba(13, 48, 78, .08) !important;
+  overflow: hidden !important;
+}
+.page-home .speakers-section .speakers-grid {
+  display: grid !important;
+  max-width: 1180px !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  gap: 16px !important;
+}
+.page-home .speakers-section .speaker-photo-wrap {
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+.page-home .speakers-section .speaker-photo-wrap img {
+  width: 95% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 10px !important;
+}
+.page-home .speakers-section .speaker-info {
+  padding: 10px 10px 13px !important;
+  text-align: center !important;
+}
+.page-home .speakers-section .speaker-info h3 {
+  color: #0b2c52 !important;
+  font-size: .94rem !important;
+  line-height: 1.22 !important;
+  margin: 0 0 5px !important;
+}
+.page-home .speakers-section .speaker-info p {
+  color: #52677d !important;
+  font-size: .77rem !important;
+  line-height: 1.3 !important;
+  margin: 0 0 4px !important;
+}
+.page-home .speakers-section .speaker-info span {
+  color: #607287 !important;
+  opacity: 1 !important;
+  font-size: .70rem !important;
+  line-height: 1.3 !important;
+  display: block !important;
+}
+@media (min-width: 721px) {
+  .page-home .speakers-section .speakers-grid {
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    column-gap: clamp(5px, 1.5vw, 18px) !important;
+    row-gap: 22px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+  .page-home .speakers-section .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    justify-self: stretch !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(6) {
+    grid-column: 2 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(7) {
+    grid-column: 4 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(8) {
+    grid-column: 6 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(9) {
+    grid-column: 8 / span 2 !important;
+    grid-row: 2 !important;
+  }
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(1) {
+    grid-column: 3 / span 2 !important;
+  }
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(2) {
+    grid-column: 5 / span 2 !important;
+  }
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(3) {
+    grid-column: 7 / span 2 !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  .page-home .speakers-section .speakers-grid {
+    max-width: 680px !important;
+    gap: 13px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 225px !important;
+  }
+}
+@media (max-width: 720px) {
+  .page-home .speakers-section .speakers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    max-width: 560px !important;
+    gap: 9px !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 180px !important;
+    padding: 7px 6px 0 !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap img {
+    width: 88% !important;
+  }
+  .page-home .speakers-section .speaker-info {
+    padding: 8px 6px 10px !important;
+  }
+  .page-home .speakers-section .speaker-info h3 {
+    font-size: .78rem !important;
+  }
+  .page-home .speakers-section .speaker-info p {
+    font-size: .64rem !important;
+  }
+  .page-home .speakers-section .speaker-info span {
+    font-size: .59rem !important;
+  }
+}
+@media (max-width: 390px) {
+  .page-home .speakers-section .speaker-photo-wrap {
+    height: 165px !important;
+  }
+}
+
+
+/* Slightly tighten the space between the SPONSORS heading and sponsor row. */
+.sponsors-grid {
+  margin-top: 32px !important;
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    margin-top: 27px !important;
+  }
+}
+
+
+/* FINAL HOMEPAGE KEYNOTE/INVITED PARITY OVERRIDE.
+   Match the dedicated Speakers tab card geometry and typography exactly. */
+main.page-home > section.speakers-section .speakers-grid,
+main.page-home section.speakers-section .speakers-grid {
+  display: grid !important;
+  width: 100% !important;
+  max-width: 1180px !important;
+  margin: 0 auto !important;
+  gap: 16px !important;
+}
+main.page-home section.speakers-section .speaker-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  border: 1px solid #dce6f0 !important;
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 12px 32px rgba(13, 48, 78, .08) !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap {
+  width: 100% !important;
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap img {
+  display: block !important;
+  width: 95% !important;
+  max-width: none !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  border-radius: 10px !important;
+}
+main.page-home section.speakers-section .speaker-info {
+  flex: 1 1 auto !important;
+  padding: 10px 10px 13px !important;
+  text-align: center !important;
+}
+main.page-home section.speakers-section .speaker-info h3 {
+  color: #0b2c52 !important;
+  font-size: .94rem !important;
+  line-height: 1.22 !important;
+  font-weight: 800 !important;
+  margin: 0 0 5px !important;
+}
+main.page-home section.speakers-section .speaker-info p {
+  color: #52677d !important;
+  font-size: .77rem !important;
+  line-height: 1.3 !important;
+  font-weight: 600 !important;
+  margin: 0 0 4px !important;
+}
+main.page-home section.speakers-section .speaker-info span {
+  display: block !important;
+  color: #607287 !important;
+  opacity: 1 !important;
+  font-size: .70rem !important;
+  line-height: 1.3 !important;
+}
+@media (min-width: 721px) {
+  main.page-home section.speakers-section .speakers-grid {
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    column-gap: clamp(5px, 1.5vw, 18px) !important;
+    row-gap: 22px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+  main.page-home section.speakers-section .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+  }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(6) { grid-column: 2 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(7) { grid-column: 4 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(8) { grid-column: 6 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(9) { grid-column: 8 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.invited-speakers-section .speakers-grid > .speaker-card:nth-child(1) { grid-column: 3 / span 2 !important; }
+  main.page-home section.invited-speakers-section .speakers-grid > .speaker-card:nth-child(2) { grid-column: 5 / span 2 !important; }
+  main.page-home section.invited-speakers-section .speakers-grid > .speaker-card:nth-child(3) { grid-column: 7 / span 2 !important; }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-home section.speakers-section .speakers-grid { max-width: 680px !important; gap: 13px !important; }
+  main.page-home section.speakers-section .speaker-photo-wrap { height: 225px !important; }
+}
+@media (max-width: 720px) {
+  main.page-home section.speakers-section .speakers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    max-width: 560px !important;
+    gap: 9px !important;
+  }
+  main.page-home section.speakers-section .speaker-photo-wrap { height: 180px !important; padding: 7px 6px 0 !important; }
+  main.page-home section.speakers-section .speaker-photo-wrap img { width: 88% !important; }
+  main.page-home section.speakers-section .speaker-info { padding: 8px 6px 10px !important; }
+  main.page-home section.speakers-section .speaker-info h3 { font-size: .78rem !important; }
+  main.page-home section.speakers-section .speaker-info p { font-size: .64rem !important; }
+  main.page-home section.speakers-section .speaker-info span { font-size: .59rem !important; }
+}
+@media (max-width: 390px) {
+  main.page-home section.speakers-section .speaker-photo-wrap { height: 165px !important; }
+}
+
+
+/* Slightly enlarge all three sponsor logo boxes without enlarging the logos. */
+.sponsors-grid .sponsor-logo-box {
+  flex-basis: 164px !important;
+  height: 164px !important;
+  min-height: 164px !important;
+  max-height: 164px !important;
+}
+.sponsors-grid .sponsor-logo-box > img {
+  max-height: 148px !important;
+}
+.sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  height: 132px !important;
+  max-height: 132px !important;
+}
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid .sponsor-logo-box {
+    flex-basis: 140px !important;
+    height: 140px !important;
+    min-height: 140px !important;
+    max-height: 140px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 126px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 110px !important;
+    max-height: 110px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid .sponsor-logo-box {
+    flex-basis: 114px !important;
+    height: 114px !important;
+    min-height: 114px !important;
+    max-height: 114px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 104px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 90px !important;
+    max-height: 90px !important;
+  }
+}
+
+
+/* Widen the three sponsor boxes as well as keeping their increased height.
+   Logo artwork remains at its current capped display size. */
+.sponsors-grid {
+  width: 100% !important;
+  max-width: 1120px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: 28px !important;
+}
+.sponsors-grid .sponsor-logo-box {
+  width: 100% !important;
+}
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid {
+    max-width: 100% !important;
+    column-gap: 18px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    width: 100% !important;
+    max-width: 100% !important;
+    column-gap: 12px !important;
+  }
+}
+
+
+/* HOMEPAGE KEYNOTE GRID: use the same three-column card sizing as Invited Speakers.
+   This deliberately removes the old five-cards-per-row layout that made the
+   keynote cards look smaller. Both homepage sections now share equal card width. */
+@media (min-width: 1001px) {
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid,
+  main.page-home section.invited-speakers-section .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 1120px !important;
+    column-gap: 22px !important;
+    row-gap: 22px !important;
+    justify-items: stretch !important;
+  }
+  main.page-home section.speakers-section .speakers-grid > .speaker-card {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    justify-self: stretch !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-home section.speakers-section .speakers-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    max-width: 760px !important;
+    column-gap: 16px !important;
+    row-gap: 18px !important;
+  }
+  main.page-home section.speakers-section .speakers-grid > .speaker-card {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
+
+/* HOMEPAGE KEYNOTES — restore five cards per row; adjust card proportions,
+   not the row count. Make cards less tall and give portraits/text more room. */
+@media (min-width: 1001px) {
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(10, minmax(0, 1fr)) !important;
+    max-width: 1180px !important;
+    width: 100% !important;
+    column-gap: 12px !important;
+    row-gap: 20px !important;
+  }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card {
+    grid-column: span 2 !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+  }
+  /* Four cards on the second row, centered beneath the first five. */
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(6) { grid-column: 2 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(7) { grid-column: 4 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(8) { grid-column: 6 / span 2 !important; grid-row: 2 !important; }
+  main.page-home section.speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(9) { grid-column: 8 / span 2 !important; grid-row: 2 !important; }
+}
+/* Wider, more balanced card proportions shared by keynote and invited sections.
+   Portrait windows are shorter; cards become less vertically stretched. */
+main.page-home section.speakers-section .speaker-card {
+  min-height: 0 !important;
+  height: auto !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap {
+  height: 185px !important;
+  padding: 9px 9px 0 !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+}
+main.page-home section.speakers-section .speaker-info {
+  padding: 10px 9px 12px !important;
+}
+main.page-home section.speakers-section .speaker-info h3 {
+  font-size: .94rem !important;
+  line-height: 1.22 !important;
+}
+main.page-home section.speakers-section .speaker-info p {
+  font-size: .77rem !important;
+  line-height: 1.3 !important;
+}
+main.page-home section.speakers-section .speaker-info span {
+  font-size: .70rem !important;
+  line-height: 1.3 !important;
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 190px !important;
+  }
+}
+@media (max-width: 720px) {
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 155px !important;
+    padding: 7px 6px 0 !important;
+  }
+}
+@media (max-width: 390px) {
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 145px !important;
+  }
+}
+
+
+/* Match homepage speaker cards to the exact card sizing used on the Speakers tab.
+   Keep the homepage keynote five-per-row layout; only mirror gallery dimensions. */
+@media (min-width: 1001px) {
+  main.page-home section.speakers-section .speakers-grid {
+    max-width: 760px !important;
+    gap: 16px !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-home section.speakers-section .speakers-grid {
+    max-width: 680px !important;
+    gap: 13px !important;
+  }
+}
+main.page-home section.speakers-section .speaker-card {
+  border-radius: 14px !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap {
+  height: 250px !important;
+  padding: 10px 8px 0 !important;
+  display: flex !important;
+  justify-content: center !important;
+}
+main.page-home section.speakers-section .speaker-photo-wrap img {
+  width: 84% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+}
+main.page-home section.speakers-section .speaker-info {
+  padding: 10px 10px 13px !important;
+}
+main.page-home section.speakers-section .speaker-info h3 {
+  font-size: .94rem !important;
+  line-height: 1.22 !important;
+  margin-bottom: 5px !important;
+}
+main.page-home section.speakers-section .speaker-info p {
+  font-size: .77rem !important;
+  line-height: 1.3 !important;
+  margin-bottom: 4px !important;
+}
+main.page-home section.speakers-section .speaker-info span {
+  font-size: .70rem !important;
+  line-height: 1.3 !important;
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 225px !important;
+  }
+}
+@media (max-width: 720px) {
+  main.page-home section.speakers-section .speakers-grid {
+    max-width: 560px !important;
+    gap: 9px !important;
+  }
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 180px !important;
+    padding: 7px 6px 0 !important;
+  }
+  main.page-home section.speakers-section .speaker-photo-wrap img {
+    width: 88% !important;
+  }
+  main.page-home section.speakers-section .speaker-info {
+    padding: 8px 6px 10px !important;
+  }
+  main.page-home section.speakers-section .speaker-info h3 {
+    font-size: .78rem !important;
+  }
+  main.page-home section.speakers-section .speaker-info p {
+    font-size: .64rem !important;
+  }
+  main.page-home section.speakers-section .speaker-info span {
+    font-size: .59rem !important;
+  }
+}
+@media (max-width: 390px) {
+  main.page-home section.speakers-section .speaker-photo-wrap {
+    height: 165px !important;
+  }
+}
+
+
+/* Sponsor correction: enlarge the actual white sponsor boxes, not the spaces
+   between them. Keep the existing three-column desktop / two-column mobile layout. */
+@media (min-width: 1051px) {
+  .sponsors-grid {
+    max-width: 1180px !important;
+    column-gap: 12px !important;
+    row-gap: 18px !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    height: 180px !important;
+    min-height: 180px !important;
+    max-height: 180px !important;
+    flex-basis: 180px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 148px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 132px !important;
+    max-height: 132px !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid {
+    column-gap: 8px !important;
+    row-gap: 14px !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    height: 154px !important;
+    min-height: 154px !important;
+    max-height: 154px !important;
+    flex-basis: 154px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 126px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 110px !important;
+    max-height: 110px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    column-gap: 6px !important;
+    row-gap: 12px !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    height: 128px !important;
+    min-height: 128px !important;
+    max-height: 128px !important;
+    flex-basis: 128px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 104px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 90px !important;
+    max-height: 90px !important;
+  }
+}
+
+
+/* FINAL SPONSOR BOX ALIGNMENT:
+   All three white logo boxes are exactly equal in width and height.
+   Keep the sponsor cards close together; do not create extra space around them. */
+.sponsors-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  width: min(100% - 24px, 1080px) !important;
+  max-width: 1080px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  column-gap: 12px !important;
+  row-gap: 14px !important;
+  justify-content: center !important;
+  justify-items: stretch !important;
+  align-items: start !important;
+}
+.sponsors-grid > .sponsor-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 8px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.sponsors-grid .sponsor-tier-label {
+  min-height: 20px !important;
+  height: 20px !important;
+  margin: 0 !important;
+  text-align: center !important;
+}
+.sponsors-grid .sponsor-tier-placeholder {
+  visibility: hidden !important;
+}
+.sponsors-grid > .sponsor-card:nth-child(3) .sponsor-logo-box {
+  margin-top: 0 !important;
+}
+.sponsors-grid .sponsor-logo-box {
+  box-sizing: border-box !important;
+  display: flex !important;
+  flex: none !important;
+  width: 100% !important;
+  height: 180px !important;
+  min-height: 180px !important;
+  max-height: 180px !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  padding: 10px !important;
+}
+.sponsors-grid .sponsor-logo-box > img {
+  display: block !important;
+  max-width: 100% !important;
+  max-height: 148px !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 auto !important;
+}
+.sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos {
+  flex-direction: row !important;
+  gap: 8px !important;
+}
+.sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  width: calc(50% - 4px) !important;
+  height: 132px !important;
+  max-width: calc(50% - 4px) !important;
+  max-height: 132px !important;
+  object-fit: contain !important;
+}
+@media (min-width: 721px) and (max-width: 1050px) {
+  .sponsors-grid {
+    width: calc(100% - 24px) !important;
+    column-gap: 10px !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    height: 154px !important;
+    min-height: 154px !important;
+    max-height: 154px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 126px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 110px !important;
+    max-height: 110px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: min(100% - 28px, 390px) !important;
+    max-width: 390px !important;
+    column-gap: 10px !important;
+    row-gap: 14px !important;
+  }
+  .sponsors-grid > .sponsor-card:nth-child(3) {
+    grid-column: 1 / -1 !important;
+    width: calc((100% - 10px) / 2) !important;
+    justify-self: center !important;
+  }
+  .sponsors-grid .sponsor-tier-label {
+    min-height: 18px !important;
+    height: 18px !important;
+  }
+  .sponsors-grid .sponsor-logo-box {
+    height: 128px !important;
+    min-height: 128px !important;
+    max-height: 128px !important;
+    padding: 7px !important;
+  }
+  .sponsors-grid .sponsor-logo-box > img {
+    max-height: 104px !important;
+  }
+  .sponsors-grid .sponsor-logo-box.sponsor-ongc-dual-logos img {
+    height: 90px !important;
+    max-height: 90px !important;
+  }
+}
+
+
+/* Match sponsor-card spacing to the Media Partner / Prize Sponsor separation:
+   40px on desktop and desktop-site-on-mobile; 10px on regular mobile. */
+@media (min-width: 721px) {
+  .sponsors-grid {
+    column-gap: 40px !important;
+    row-gap: 18px !important;
+  }
+}
+@media (max-width: 720px) {
+  .sponsors-grid {
+    column-gap: 10px !important;
+    row-gap: 14px !important;
+  }
+}
+
+
+/* FIX SPEAKERS TAB — INVITED SPEAKERS:
+   Use three real equal-width columns. Remove the old 10-track offsets that
+   pushed the first card off-centre and made the row look clipped. */
+@media (min-width: 721px) {
+  main.page-speakers > .invited-speakers-section .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    width: min(calc(100% - 40px), 960px) !important;
+    max-width: 960px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    column-gap: 22px !important;
+    row-gap: 22px !important;
+    justify-content: center !important;
+    justify-items: stretch !important;
+    align-items: start !important;
+  }
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card,
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(1),
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(2),
+  main.page-speakers > .invited-speakers-section .speakers-grid > .speaker-card:nth-child(3) {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+    justify-self: stretch !important;
+  }
+  main.page-speakers > .invited-speakers-section .speaker-info {
+    flex: 0 0 auto !important;
+  }
+}
+@media (min-width: 721px) and (max-width: 1000px) {
+  main.page-speakers > .invited-speakers-section .speakers-grid {
+    width: min(calc(100% - 32px), 760px) !important;
+    max-width: 760px !important;
+    column-gap: 16px !important;
+  }
+}
