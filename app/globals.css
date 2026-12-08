@@ -10329,3 +10329,72 @@ body {
     transform: translate(50%, -50%) !important;
   }
 }
+
+
+/* Sponsor tier labels replace the former floating Silver/Bronze badge images. */
+.sponsor-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  gap: 6px !important;
+  overflow: visible !important;
+}
+.sponsor-tier-label {
+  display: block !important;
+  position: static !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ffffff !important;
+  font-size: .78rem !important;
+  font-weight: 850 !important;
+  letter-spacing: .12em !important;
+  line-height: 1.25 !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+}
+.sponsor-card .sponsor-logo-box {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  height: auto !important;
+  max-height: none !important;
+}
+@media (max-width: 720px) {
+  .sponsor-card {
+    height: 126px !important;
+    min-height: 126px !important;
+    max-height: 126px !important;
+    padding: 7px !important;
+    gap: 4px !important;
+  }
+  .sponsor-tier-label {
+    font-size: .62rem !important;
+    letter-spacing: .07em !important;
+  }
+  .sponsor-card .sponsor-logo-box {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+}
+
+
+/* ONGC sponsor card: display both supplied ONGC logos side by side. */
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px !important;
+  padding: 8px !important;
+  box-sizing: border-box !important;
+}
+.sponsor-card .sponsor-logo-box.sponsor-ongc-dual-logos img {
+  display: block !important;
+  width: calc(50% - 4px) !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  max-width: calc(50% - 4px) !important;
+  object-fit: contain !important;
+}
