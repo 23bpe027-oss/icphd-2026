@@ -12418,3 +12418,67 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     grid-column: 13 / span 4 !important;
   }
 }
+
+
+/* MOBILE CHROME DESKTOP-SITE MODE ONLY:
+   Use the exact same five-column grid for keynote and invited sections.
+   This guarantees invited cards, portraits and text areas have the same
+   horizontal width as each keynote card (not a narrower 3-column gallery). */
+@media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid,
+  .page-home .invited-speakers-section .speakers-grid {
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    width: calc(100% - 32px) !important;
+    max-width: 1180px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    column-gap: 12px !important;
+    row-gap: 16px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card,
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card {
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 320px !important;
+    min-height: 320px !important;
+    max-height: 320px !important;
+    justify-self: stretch !important;
+    align-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Four keynote cards centered on the second row. */
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(6) { grid-column: 2 !important; grid-row: 2 !important; }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(7) { grid-column: 3 !important; grid-row: 2 !important; }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(8) { grid-column: 4 !important; grid-row: 2 !important; }
+  .page-home .speakers-section:not(.invited-speakers-section) .speakers-grid > .speaker-card:nth-child(9) { grid-column: 5 !important; grid-row: 2 !important; }
+
+  /* Three invited cards centered, each exactly one keynote column wide. */
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(1) { grid-column: 2 !important; grid-row: 1 !important; }
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(2) { grid-column: 3 !important; grid-row: 1 !important; }
+  .page-home .invited-speakers-section .speakers-grid > .speaker-card:nth-child(3) { grid-column: 4 !important; grid-row: 1 !important; }
+
+  .page-home .speakers-section .speaker-photo-wrap {
+    width: 100% !important;
+    height: 150px !important;
+    min-height: 150px !important;
+    max-height: 150px !important;
+    flex: 0 0 150px !important;
+    box-sizing: border-box !important;
+  }
+  .page-home .speakers-section .speaker-photo-wrap img {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+  }
+}
