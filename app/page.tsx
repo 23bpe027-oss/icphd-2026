@@ -377,7 +377,8 @@ export default function Home() {
                       <img src="/assets/guest-dharm-pal.jpg" alt="Shri Dharam Pal" />
                       <div className="guest-of-honor-caption">
                         <h3>Shri Dharam Pal</h3>
-                        <p>Head of Institute (HOI), Institute of Reservoir Studies, ONGC</p>
+                        <p>Head of Institute (HOI)</p>
+                        <p>Institute of Reservoir Studies ONGC</p>
                       </div>
                     </article>
                     <article className="guest-of-honor-card guest-card-chanchal">

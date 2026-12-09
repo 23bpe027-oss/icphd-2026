@@ -12917,10 +12917,10 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
 @media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
   .association-guests-layout {
     display: grid !important;
-    grid-template-columns: minmax(210px, 1.8fr) minmax(235px, 2fr) minmax(118px, 0.98fr) !important;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 2.04fr) minmax(0, 1fr) !important;
     width: 100% !important;
     max-width: 100% !important;
-    column-gap: 10px !important;
+    column-gap: 8px !important;
     row-gap: 0 !important;
     align-items: start !important;
   }
@@ -12943,7 +12943,7 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     grid-template-rows: repeat(2, 130px) !important;
     grid-auto-rows: 130px !important;
-    gap: 9px !important;
+    gap: 8px !important;
     justify-items: stretch !important;
   }
 
@@ -12966,6 +12966,11 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
 
   .association-chapters .association-fipi img {
     width: 100% !important;
+  }
+
+  .association-chapters > .mini-label {
+    text-align: left !important;
+    margin-left: 0 !important;
   }
 
   .association-chapters > .mini-label,
