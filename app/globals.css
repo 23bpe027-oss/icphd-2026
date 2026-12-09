@@ -13143,3 +13143,94 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     box-sizing: border-box !important;
   }
 }
+
+
+/* Desktop only: lock the Chief Guest card, portrait and caption to the
+   exact width of either Guest of Honour card (420px panel / two cards
+   with a 10px gap = 205px each). Other responsive layouts are untouched. */
+@media screen and (pointer: fine) and (min-width: 1201px) {
+  .guest-of-honor-panel .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 205px !important;
+    min-width: 205px !important;
+    max-width: 205px !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card > img,
+  .chief-guest-panel .guest-of-honor-card > img {
+    width: 171px !important;
+    max-width: 171px !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-caption,
+  .chief-guest-panel .guest-of-honor-caption {
+    width: 205px !important;
+    max-width: 205px !important;
+    box-sizing: border-box !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    width: 205px !important;
+    min-width: 205px !important;
+    max-width: 205px !important;
+    grid-template-columns: 205px !important;
+  }
+}
+
+
+/* Final correction for mobile Chrome Desktop-site mode:
+   left-align the association heading and make all three guest cards exactly
+   the same width. The Guest of Honour panel is 2x the Chief Guest track;
+   its two cards and the single Chief Guest card therefore match. */
+@media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
+  .association-guests-layout {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1.8fr) minmax(0, .9fr) !important;
+    column-gap: 8px !important;
+  }
+
+  .association-chapters > .mini-label {
+    text-align: left !important;
+    text-align-last: left !important;
+    margin-left: 0 !important;
+    justify-self: start !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    gap: 8px !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc(100% - 4px) !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    height: 238px !important;
+    min-height: 238px !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card > img,
+  .chief-guest-panel .guest-of-honor-card > img {
+    width: calc(100% - 16px) !important;
+    height: 158px !important;
+    min-height: 158px !important;
+    flex: 0 0 158px !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-caption,
+  .chief-guest-panel .guest-of-honor-caption {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
