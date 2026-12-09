@@ -380,7 +380,7 @@ export default function Home() {
                         <p>Head of Institute (HOI), Institute of Reservoir Studies, ONGC</p>
                       </div>
                     </article>
-                    <article className="guest-of-honor-card">
+                    <article className="guest-of-honor-card guest-card-chanchal">
                       <img src="/assets/guest-chanchal-samanta.jpg" alt="Dr. Chanchal Samanta" />
                       <div className="guest-of-honor-caption">
                         <h3>Dr. Chanchal Samanta</h3>
@@ -393,7 +393,7 @@ export default function Home() {
                 <div className="guest-of-honor-panel chief-guest-panel">
                   <p className="mini-label">CHIEF GUEST</p>
                   <div className="guest-of-honor-grid">
-                    <article className="guest-of-honor-card">
+                    <article className="guest-of-honor-card guest-card-ashish">
                       <img src="/assets/guest-ashish-agarwal.jpg" alt="Dr. Ashish Agarwal" />
                       <div className="guest-of-honor-caption">
                         <h3>Dr. Ashish Agarwal</h3>

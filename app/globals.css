@@ -12917,7 +12917,7 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
 @media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
   .association-guests-layout {
     display: grid !important;
-    grid-template-columns: minmax(190px, 0.82fr) minmax(310px, 1.55fr) minmax(145px, 0.72fr) !important;
+    grid-template-columns: minmax(210px, 1.8fr) minmax(235px, 2fr) minmax(118px, 0.98fr) !important;
     width: 100% !important;
     max-width: 100% !important;
     column-gap: 10px !important;
@@ -12933,33 +12933,34 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     margin: 0 !important;
   }
 
-  /* Smaller chapter boxes only in mobile Desktop-site mode. */
+  /* Give the chapter logos more room, closer to their desktop presentation,
+     while narrowing the guest panels to keep the complete row in view. */
   .association-chapters .association-logos {
     width: 100% !important;
     max-width: 100% !important;
     margin: 0 !important;
     transform: none !important;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    grid-template-rows: repeat(2, 108px) !important;
-    grid-auto-rows: 108px !important;
-    gap: 8px !important;
+    grid-template-rows: repeat(2, 130px) !important;
+    grid-auto-rows: 130px !important;
+    gap: 9px !important;
     justify-items: stretch !important;
   }
 
   .association-chapters .association-slot {
     width: 100% !important;
     max-width: none !important;
-    height: 108px !important;
-    min-height: 108px !important;
-    padding: 5px !important;
+    height: 130px !important;
+    min-height: 130px !important;
+    padding: 7px !important;
     box-sizing: border-box !important;
   }
 
   .association-chapters .association-slot img {
     width: 100% !important;
     max-width: 100% !important;
-    height: 96px !important;
-    max-height: 96px !important;
+    height: 116px !important;
+    max-height: 116px !important;
     object-fit: contain !important;
   }
 
@@ -13033,15 +13034,79 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
 
   .chief-guest-panel .guest-of-honor-grid {
     grid-template-columns: minmax(0, 1fr) !important;
-    width: 100% !important;
+    width: calc((100% - 8px) / 2) !important;
     max-width: 100% !important;
     height: 238px !important;
-    margin: 0 !important;
+    margin: 0 auto !important;
   }
 
   .chief-guest-panel .guest-of-honor-card {
     width: 100% !important;
     height: 238px !important;
     min-height: 238px !important;
+  }
+}
+
+
+/* Desktop-only: make the Chief Guest card exactly as wide as either
+   individual Guest of Honour card. The photo and caption inherit that
+   same card width, so image sizing and text wrapping match as well.
+   Touch-device desktop-site mode and regular mobile are not affected. */
+@media screen and (pointer: fine) and (min-width: 1201px) {
+  .association-guests-layout {
+    grid-template-columns: minmax(0, 531px) minmax(0, 420px) 205px !important;
+  }
+
+  .guest-of-honor-panel {
+    width: 420px !important;
+    min-width: 420px !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-grid {
+    width: 420px !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 10px !important;
+  }
+
+  .chief-guest-panel {
+    width: 205px !important;
+    min-width: 205px !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    width: 205px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card > img,
+  .chief-guest-panel .guest-of-honor-card > img {
+    width: calc(100% - 34px) !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-caption,
+  .chief-guest-panel .guest-of-honor-caption {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+
+/* Regular mobile only: tighten the line spacing between role and company
+   for Dr. Chanchal Samanta and Dr. Ashish Agarwal. Other guest cards and
+   desktop / desktop-site layouts retain their existing typography. */
+@media (max-width: 720px) {
+  .guest-card-chanchal .guest-of-honor-caption p,
+  .guest-card-ashish .guest-of-honor-caption p {
+    line-height: 1.16 !important;
+    margin-top: 1px !important;
+    margin-bottom: 0 !important;
   }
 }
