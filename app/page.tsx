@@ -371,20 +371,34 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="guest-of-honor-panel">
-                  <p className="mini-label">GUESTS OF HONOR</p>
+                  <p className="mini-label">GUESTS OF HONOUR</p>
                   <div className="guest-of-honor-grid">
                     <article className="guest-of-honor-card">
-                      <img src="/assets/guest-dharm-pal.jpg" alt="Shri Dharm Pal" />
+                      <img src="/assets/guest-dharm-pal.jpg" alt="Shri Dharam Pal" />
                       <div className="guest-of-honor-caption">
-                        <h3>Shri Dharm Pal</h3>
+                        <h3>Shri Dharam Pal</h3>
                         <p>Head of Institute (HOI), Institute of Reservoir Studies, ONGC</p>
                       </div>
                     </article>
                     <article className="guest-of-honor-card">
-                      <img src="/assets/guest-ashish-agarwal.jpg" alt="Shri Ashish Liladhar Agarwal" />
+                      <img src="/assets/guest-chanchal-samanta.jpg" alt="Dr. Chanchal Samanta" />
                       <div className="guest-of-honor-caption">
-                        <h3>Shri Ashish Liladhar Agarwal</h3>
-                        <p>MD and CEO, SEROS</p>
+                        <h3>Dr. Chanchal Samanta</h3>
+                        <p>Deputy General Manager (R&amp;D)</p>
+                        <p>Bharat Petroleum Corporation Limited</p>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+                <div className="guest-of-honor-panel chief-guest-panel">
+                  <p className="mini-label">CHIEF GUEST</p>
+                  <div className="guest-of-honor-grid">
+                    <article className="guest-of-honor-card">
+                      <img src="/assets/guest-ashish-agarwal.jpg" alt="Dr. Ashish Agarwal" />
+                      <div className="guest-of-honor-caption">
+                        <h3>Dr. Ashish Agarwal</h3>
+                        <p>MD &amp; CEO</p>
+                        <p>SEROS</p>
                       </div>
                     </article>
                   </div>
