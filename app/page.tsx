@@ -449,7 +449,6 @@ export default function Home() {
             </div>
           </div>
         </div>
-        <div className="announcement"><b>Abstract Submission Extended to 20th November 2026</b><b>Sponsorship &amp; Exhibition Opportunities Open</b></div>
         <div className="quick-actions"><a href="/ICPHD%202026_PDEU%20Gandhinagar_Flyer.pdf" target="_blank" rel="noopener noreferrer" onClick={(event) => { event.preventDefault(); openAndDownloadPdf("/ICPHD%202026_PDEU%20Gandhinagar_Flyer.pdf", "ICPHD 2026_PDEU Gandhinagar_Flyer.pdf"); }}>Download Flyer</a><a href="/Brochure_ICPHD%202026_PDEU%20Gandhinagar.pdf" target="_blank" rel="noopener noreferrer" onClick={(event) => { event.preventDefault(); openAndDownloadPdf("/Brochure_ICPHD%202026_PDEU%20Gandhinagar.pdf", "Brochure_ICPHD 2026_PDEU Gandhinagar.pdf"); }}>Download Brochure</a><a href="/Sponsorship-ICPHD-2026.pdf" target="_blank" rel="noopener noreferrer" onClick={(event) => { event.preventDefault(); openAndDownloadPdf("/Sponsorship-ICPHD-2026.pdf", "Sponsorship-ICPHD-2026.pdf"); }}>Sponsorship Details</a></div>
 
       </section>

@@ -12869,3 +12869,179 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     min-height: 314px !important;
   }
 }
+
+
+/* Requested heading alignment corrections. On desktop and mobile desktop-site
+   widths, keep IN ASSOCIATION WITH left aligned above the chapter logos.
+   On regular mobile, center the Chief Guest label above its card. */
+@media (min-width: 721px) {
+  .association-chapters > .mini-label {
+    text-align: left !important;
+    margin-left: 0 !important;
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .chief-guest-panel > .mini-label {
+    width: 100% !important;
+    display: block !important;
+    text-align: center !important;
+    margin: 0 auto 10px !important;
+  }
+}
+
+
+/* Regular mobile sponsor spacing: remove the empty tier-label space above
+   SEMICONFAB so its logo box sits closer to the ONGC and BPCL row.
+   This changes spacing only, not any sponsor card or logo-box dimensions. */
+@media (max-width: 720px) {
+  .sponsors-grid > .sponsor-card:nth-child(3) .sponsor-tier-placeholder {
+    display: none !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .sponsors-grid {
+    row-gap: 7px !important;
+  }
+}
+
+
+/* Mobile browser in Desktop-site mode (touch device with a wide CSS viewport):
+   compact the association logos and all three guest cards so the complete
+   association + Guest of Honour + Chief Guest row fits without overlap.
+   Regular desktop and regular mobile rules are left untouched. */
+@media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
+  .association-guests-layout {
+    display: grid !important;
+    grid-template-columns: minmax(190px, 0.82fr) minmax(310px, 1.55fr) minmax(145px, 0.72fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    column-gap: 10px !important;
+    row-gap: 0 !important;
+    align-items: start !important;
+  }
+
+  .association-chapters,
+  .guest-of-honor-panel,
+  .chief-guest-panel {
+    min-width: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+  }
+
+  /* Smaller chapter boxes only in mobile Desktop-site mode. */
+  .association-chapters .association-logos {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    transform: none !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(2, 108px) !important;
+    grid-auto-rows: 108px !important;
+    gap: 8px !important;
+    justify-items: stretch !important;
+  }
+
+  .association-chapters .association-slot {
+    width: 100% !important;
+    max-width: none !important;
+    height: 108px !important;
+    min-height: 108px !important;
+    padding: 5px !important;
+    box-sizing: border-box !important;
+  }
+
+  .association-chapters .association-slot img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 96px !important;
+    max-height: 96px !important;
+    object-fit: contain !important;
+  }
+
+  .association-chapters .association-fipi img {
+    width: 100% !important;
+  }
+
+  .association-chapters > .mini-label,
+  .guest-of-honor-panel > .mini-label,
+  .chief-guest-panel > .mini-label {
+    width: 100% !important;
+    height: 18px !important;
+    line-height: 18px !important;
+    margin: 0 0 7px !important;
+    font-size: clamp(9px, 1.05vw, 12px) !important;
+    letter-spacing: .1em !important;
+    text-align: center !important;
+  }
+
+  .guest-of-honor-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 238px !important;
+    margin: 0 !important;
+    gap: 8px !important;
+    align-items: stretch !important;
+  }
+
+  .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 238px !important;
+    min-height: 238px !important;
+    box-sizing: border-box !important;
+    border-radius: 9px !important;
+  }
+
+  .guest-of-honor-card > img {
+    width: calc(100% - 16px) !important;
+    height: 158px !important;
+    min-height: 158px !important;
+    flex: 0 0 158px !important;
+    margin: 7px auto 0 !important;
+    object-fit: cover !important;
+  }
+
+  .guest-of-honor-caption {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 5px 4px 6px !important;
+    overflow: hidden !important;
+  }
+
+  .guest-of-honor-caption h3 {
+    min-height: 2.25em !important;
+    height: 2.25em !important;
+    margin: 0 0 3px !important;
+    font-size: clamp(9px, 1.02vw, 12px) !important;
+    line-height: 1.15 !important;
+    letter-spacing: -.02em !important;
+  }
+
+  .guest-of-honor-caption p {
+    font-size: clamp(8px, .88vw, 10px) !important;
+    line-height: 1.18 !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 238px !important;
+    margin: 0 !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    height: 238px !important;
+    min-height: 238px !important;
+  }
+}
