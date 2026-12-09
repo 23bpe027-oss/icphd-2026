@@ -13115,3 +13115,31 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     margin-bottom: 0 !important;
   }
 }
+
+
+/* Mobile Desktop-site mode: all three speaker cards share one consistent
+   card size after Shri Dharam Pal and Dr. Ashish Agarwal are reassigned. */
+@media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
+  .guest-of-honor-panel .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 238px !important;
+    min-height: 238px !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card > img,
+  .chief-guest-panel .guest-of-honor-card > img {
+    width: calc(100% - 16px) !important;
+    height: 158px !important;
+    min-height: 158px !important;
+    flex: 0 0 158px !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-caption,
+  .chief-guest-panel .guest-of-honor-caption {
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}

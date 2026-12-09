@@ -373,12 +373,12 @@ export default function Home() {
                 <div className="guest-of-honor-panel">
                   <p className="mini-label">GUESTS OF HONOUR</p>
                   <div className="guest-of-honor-grid">
-                    <article className="guest-of-honor-card">
-                      <img src="/assets/guest-dharm-pal.jpg" alt="Shri Dharam Pal" />
+                    <article className="guest-of-honor-card guest-card-ashish">
+                      <img src="/assets/guest-ashish-agarwal.jpg" alt="Dr. Ashish Agarwal" />
                       <div className="guest-of-honor-caption">
-                        <h3>Shri Dharam Pal</h3>
-                        <p>Head of Institute (HOI)</p>
-                        <p>Institute of Reservoir Studies ONGC</p>
+                        <h3>Dr. Ashish Agarwal</h3>
+                        <p>MD &amp; CEO</p>
+                        <p>SEROS</p>
                       </div>
                     </article>
                     <article className="guest-of-honor-card guest-card-chanchal">
@@ -394,12 +394,12 @@ export default function Home() {
                 <div className="guest-of-honor-panel chief-guest-panel">
                   <p className="mini-label">CHIEF GUEST</p>
                   <div className="guest-of-honor-grid">
-                    <article className="guest-of-honor-card guest-card-ashish">
-                      <img src="/assets/guest-ashish-agarwal.jpg" alt="Dr. Ashish Agarwal" />
+                    <article className="guest-of-honor-card guest-card-dharam">
+                      <img src="/assets/guest-dharm-pal.jpg" alt="Shri Dharam Pal" />
                       <div className="guest-of-honor-caption">
-                        <h3>Dr. Ashish Agarwal</h3>
-                        <p>MD &amp; CEO</p>
-                        <p>SEROS</p>
+                        <h3>Shri Dharam Pal</h3>
+                        <p>Head of Institute (HOI)</p>
+                        <p>Institute of Reservoir Studies ONGC</p>
                       </div>
                     </article>
                   </div>
