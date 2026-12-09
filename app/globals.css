@@ -13234,3 +13234,29 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     box-sizing: border-box !important;
   }
 }
+
+
+/* Mobile Desktop-site mode: match the guest-card height to the complete
+   two-row student-chapter grid (2 x 130px rows + 8px row gap = 268px). */
+@media screen and (pointer: coarse) and (min-width: 721px) and (max-width: 1200px) {
+  .guest-of-honor-panel .guest-of-honor-grid,
+  .chief-guest-panel .guest-of-honor-grid {
+    height: 268px !important;
+    min-height: 268px !important;
+    max-height: 268px !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    height: 268px !important;
+    min-height: 268px !important;
+    max-height: 268px !important;
+  }
+
+  .guest-of-honor-panel .guest-of-honor-card > img,
+  .chief-guest-panel .guest-of-honor-card > img {
+    height: 178px !important;
+    min-height: 178px !important;
+    flex: 0 0 178px !important;
+  }
+}
