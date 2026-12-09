@@ -12549,3 +12549,323 @@ main.page-home section.invited-speakers-section .speaker-photo-wrap img {
     font-size: 30px;
   }
 }
+
+
+/* Final desktop alignment: association boxes, two Guests of Honour, and
+   the Chief Guest all sit in one horizontal row. The Chief Guest card uses
+   the same dimensions as each individual Guest of Honour card. */
+@media (min-width: 901px) {
+  .association-guests-layout {
+    display: grid !important;
+    grid-template-columns: minmax(230px, 1fr) minmax(330px, 1.4fr) minmax(165px, .7fr) !important;
+    align-items: start !important;
+    column-gap: 12px !important;
+    row-gap: 0 !important;
+  }
+
+  .association-chapters,
+  .guest-of-honor-panel,
+  .chief-guest-panel {
+    min-width: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  /* Move the complete student-chapter logo grid further left and tighten
+     the space between it and the Guest of Honour cards. */
+  .association-chapters .association-logos {
+    width: calc(100% + 18px) !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    transform: translateX(-26px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(2, 150px) !important;
+    grid-auto-rows: 150px !important;
+    gap: 11px !important;
+    justify-items: stretch !important;
+  }
+
+  .association-chapters .association-slot {
+    width: 100% !important;
+    max-width: none !important;
+    height: 150px !important;
+    justify-self: stretch !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-panel > .mini-label,
+  .association-chapters > .mini-label {
+    height: 18px !important;
+    line-height: 18px !important;
+    margin: 0 0 10px !important;
+    text-align: center !important;
+  }
+
+  .guest-of-honor-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    margin: 0 !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+  }
+
+  .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    min-height: 314px !important;
+    box-sizing: border-box !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    margin: 0 !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    min-height: 314px !important;
+  }
+}
+
+/* Keep the original stacked layout on regular mobile screens. */
+@media (max-width: 900px) {
+  .chief-guest-panel {
+    margin-top: 18px !important;
+  }
+}
+
+
+/* Correction: preserve the student-chapter box dimensions exactly; shift
+   their grid left without widening, narrowing, or resizing the boxes.
+   The guest cards alone are sized to fit the three-panel horizontal row. */
+@media (min-width: 901px) {
+  .association-guests-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 531px) minmax(0, 420px) minmax(0, 200px) !important;
+    column-gap: 12px !important;
+    align-items: start !important;
+  }
+
+  .association-chapters {
+    min-width: 0 !important;
+  }
+
+  .association-chapters .association-logos {
+    width: 531px !important;
+    max-width: 531px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    transform: translateX(-26px) !important;
+    grid-template-columns: repeat(2, 260px) !important;
+    grid-template-rows: repeat(2, 150px) !important;
+    grid-auto-rows: 150px !important;
+    column-gap: 11px !important;
+    row-gap: 11px !important;
+    justify-items: stretch !important;
+  }
+
+  .association-chapters .association-slot {
+    width: 260px !important;
+    max-width: 260px !important;
+    height: 150px !important;
+    min-height: 150px !important;
+    box-sizing: border-box !important;
+    justify-self: stretch !important;
+  }
+
+  /* Keep the two Guest of Honour cards and the Chief Guest card identical
+     in width and height, while allowing their panels to share one row. */
+  .guest-of-honor-panel,
+  .chief-guest-panel {
+    min-width: 0 !important;
+    margin-top: 0 !important;
+  }
+
+  .guest-of-honor-panel > .mini-label,
+  .chief-guest-panel > .mini-label,
+  .association-chapters > .mini-label {
+    height: 18px !important;
+    line-height: 18px !important;
+    margin: 0 0 10px !important;
+    text-align: center !important;
+  }
+
+  .guest-of-honor-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    margin: 0 !important;
+    gap: 10px !important;
+    align-items: stretch !important;
+  }
+
+  .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    min-height: 314px !important;
+    box-sizing: border-box !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 314px !important;
+    margin: 0 !important;
+  }
+}
+
+
+/* Mobile guest layout: two Guests of Honour cards on the first row,
+   followed by the Chief Guest card centered underneath. All three cards
+   share exactly the same width and height. */
+@media (max-width: 720px) {
+  .association-guests-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+
+  .guest-of-honor-panel,
+  .chief-guest-panel {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding-inline: 3px !important;
+    box-sizing: border-box !important;
+  }
+
+  .guest-of-honor-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 226px !important;
+    margin: 8px auto 0 !important;
+    gap: 8px !important;
+    justify-items: stretch !important;
+    align-items: stretch !important;
+  }
+
+  .guest-of-honor-card,
+  .chief-guest-panel .guest-of-honor-card {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: 226px !important;
+    min-height: 226px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .guest-of-honor-card > img {
+    display: block !important;
+    width: calc(100% - 18px) !important;
+    height: 142px !important;
+    min-height: 142px !important;
+    flex: 0 0 142px !important;
+    object-fit: cover !important;
+    margin: 8px auto 0 !important;
+  }
+
+  .guest-of-honor-caption {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 6px 5px 7px !important;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  .guest-of-honor-caption h3 {
+    width: 100% !important;
+    min-height: 2.4em !important;
+    height: 2.4em !important;
+    margin: 0 0 3px !important;
+    font-size: clamp(.58rem, 2.4vw, .72rem) !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+
+  .guest-of-honor-caption p {
+    margin: 0 !important;
+    font-size: clamp(.52rem, 2.05vw, .64rem) !important;
+    line-height: 1.2 !important;
+    text-align: center !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc((100% - 8px) / 2) !important;
+    max-width: none !important;
+    height: 226px !important;
+    margin: 8px auto 0 !important;
+    justify-items: stretch !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    max-width: none !important;
+    height: 226px !important;
+    min-height: 226px !important;
+  }
+}
+
+/* Keep the same two-plus-one arrangement on narrow tablet/mobile widths. */
+@media (min-width: 521px) and (max-width: 900px) {
+  .association-guests-layout {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+  }
+
+  .guest-of-honor-panel,
+  .chief-guest-panel {
+    width: 100% !important;
+    margin-top: 0 !important;
+  }
+
+  .guest-of-honor-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    width: min(100%, 560px) !important;
+    height: 314px !important;
+    margin: 8px auto 0 !important;
+    gap: 12px !important;
+  }
+
+  .guest-of-honor-card {
+    width: 100% !important;
+    height: 314px !important;
+    min-height: 314px !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    width: calc((min(100%, 560px) - 12px) / 2) !important;
+    height: 314px !important;
+    margin: 8px auto 0 !important;
+  }
+
+  .chief-guest-panel .guest-of-honor-card {
+    width: 100% !important;
+    height: 314px !important;
+    min-height: 314px !important;
+  }
+}
