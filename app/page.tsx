@@ -413,21 +413,80 @@ export default function Home() {
       <section className="dark-strip reveal reveal-delay-1">
         <div className="sponsors-section">
           <p className="sponsors-heading">SPONSORS</p>
-          <div className="sponsors-grid">
-            <div className="sponsor-card">
-              <p className="sponsor-tier-label">SILVER SPONSOR</p>
-              <div className="sponsor-logo-box sponsor-ongc-dual-logos">
-                <img src="/assets/sponsor-ongc-wordmark.jpg" alt="ONGC Energy: Now and Next logo" />
-                <img src="/assets/sponsor-ongc-emblem.jpg" alt="ONGC Hindi emblem logo" />
+          <div className="sponsor-marquee-viewport">
+            <div className="sponsor-marquee-track">
+              <div className="sponsor-marquee-group">
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label">SILVER SPONSOR</p>
+                  <div className="sponsor-logo-box sponsor-ongc-dual-logos">
+                    <img src="/assets/sponsor-ongc-wordmark.jpg" alt="ONGC Energy: Now and Next logo" />
+                    <img src="/assets/sponsor-ongc-emblem.jpg" alt="ONGC Hindi emblem logo" />
+                  </div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label">BRONZE SPONSOR</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl-cropped.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-semiconfab.jpg" alt="SEMICONFAB Technologies" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-gujarat-tourism.png" alt="Gujarat Tourism" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box sponsor-ongc-dual-logos sponsor-dst-gujcost-logos">
+                    <img src="/assets/sponsor-dst-hq.png" alt="Department of Science and Technology logo" />
+                    <img src="/assets/sponsor-gujcost-hq.jpg" alt="Gujarat Council on Science and Technology logo" />
+                  </div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-a2ptech-hq.jpg" alt="A2PTECH Oil and Gas Consultancy" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-jundal-hq.jpg" alt="Jundal Drilling and Industries Limited" /></div>
+                </div>
               </div>
-            </div>
-            <div className="sponsor-card">
-              <p className="sponsor-tier-label">BRONZE SPONSOR</p>
-              <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl-cropped.jpg" alt="Bharat Petroleum Corporation Limited" /></div>
-            </div>
-            <div className="sponsor-card">
-              <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
-              <div className="sponsor-logo-box"><img src="/assets/sponsor-semiconfab.jpg" alt="SEMICONFAB Technologies" /></div>
+              <div className="sponsor-marquee-group" aria-hidden="true">
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label">SILVER SPONSOR</p>
+                  <div className="sponsor-logo-box sponsor-ongc-dual-logos">
+                    <img src="/assets/sponsor-ongc-wordmark.jpg" alt="" />
+                    <img src="/assets/sponsor-ongc-emblem.jpg" alt="" />
+                  </div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label">BRONZE SPONSOR</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-bpcl-cropped.jpg" alt="" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-semiconfab.jpg" alt="" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-gujarat-tourism.png" alt="" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box sponsor-ongc-dual-logos sponsor-dst-gujcost-logos">
+                    <img src="/assets/sponsor-dst-hq.png" alt="" />
+                    <img src="/assets/sponsor-gujcost-hq.jpg" alt="" />
+                  </div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-a2ptech-hq.jpg" alt="" /></div>
+                </div>
+                <div className="sponsor-card">
+                  <p className="sponsor-tier-label sponsor-tier-placeholder" aria-hidden="true">&nbsp;</p>
+                  <div className="sponsor-logo-box"><img src="/assets/sponsor-jundal-hq.jpg" alt="" /></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
